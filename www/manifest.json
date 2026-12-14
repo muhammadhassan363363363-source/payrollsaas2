@@ -1,0 +1,25 @@
+{
+  "name": "Staff Biometric Attendance & 1-Click Payroll",
+  "short_name": "StaffPayroll",
+  "description": "AI Face Recognition Staff Attendance (Owner-Only Fingerprint Admin Lock), Custom Shift Hours, Loans, Payslips & 1-Click Payroll",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
